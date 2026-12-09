@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABHIRUCHI | South Indian Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="image3.jpeg">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="image3.jpeg" alt="Abhiruchi Logo">
+            <h2>ABHIRUCHI</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="cart-btn" onclick="showCart()">
+                🛒 Cart (<b id="cart-count">0</b>)
+            </button>
+        </div>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Welcome to ABHIRUCHI</h1>
+
+            <h3 id="greeting">Welcome!</h3>
+
+            <p>Authentic South Indian Flavours</p>
+
+            <p>Taste That Feels Like Home</p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="idli.jpeg"
+                 alt="Traditional South Indian Food">
+                             <img src="dosa.jpeg"
+                 alt="Traditional South Indian Food">
+            <img src="meals.jpeg"
+                 alt="Traditional South Indian Food">
+                             <img src="pongal.jpeg"
+                 alt="Traditional South Indian Food">
+                             <img src="vada.jpeg"
+                 alt="Traditional South Indian Food">
+                 <img src="Uttapam.jpeg"
+                 alt="Traditional South Indian Food">
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to ABHIRUCHI, your destination for delicious
+            and authentic South Indian food. We serve traditional
+            flavours with freshness, quality and care.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+
+        <ul>
+            <li>Authentic South Indian Taste</li>
+            <li>Freshly Prepared Food</li>
+            <li>Affordable Prices</li>
+            <li>Quality and Customer Satisfaction</li>
+        </ul>
+
+        <h3>How It Works</h3>
+
+        <ol>
+            <li>Explore our food menu.</li>
+            <li>Add your favourite food to cart.</li>
+            <li>Place your order through WhatsApp.</li>
+        </ol>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu" id="menu">
+
+        <h2>Our Special Menu</h2>
+
+        <div class="food-container" id="food-container">
+            <!-- Food cards generated using JavaScript -->
+        </div>
+
+    </section>
+
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="pricing">
+
+        <h2>Our Price List</h2>
+
+        <table>
+
+            <caption>ABHIRUCHI Food Menu</caption>
+
+            <tr>
+                <th>Food Item</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Dosa</td>
+                <td>₹20</td>
+            </tr>
+
+            <tr>
+                <td>Idli</td>
+                <td>₹20</td>
+            </tr>
+
+            <tr>
+                <td>Vada</td>
+                <td>₹25</td>
+            </tr>
+
+            <tr>
+                <td>Pongal</td>
+                <td>₹30</td>
+            </tr>
+
+            <tr>
+                <td>Uttapam</td>
+                <td>₹35</td>
+            </tr>
+
+            <tr>
+                <td>South Indian Meals</td>
+                <td>Contact for Price</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+    <section class="cart" id="cart">
+
+        <h2>Your Cart</h2>
+
+        <div id="cart-items">
+            Your cart is empty.
+        </div>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button onclick="clearCart()" class="btn">
+            Clear Cart
+        </button>
+
+        <button onclick="placeOrder()" class="btn">
+            Order on WhatsApp
+        </button>
+
+    </section>
+
+
+    <!-- LOCATION SECTION -->
+    <section class="location">
+
+        <h2>Find Us</h2>
+
+        <p>
+            Near Railway Station, Doggavanipalem, Pendurthi,
+            Visakhapatnam District.
+        </p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Abhiruchi+South+Indian+Restaurant&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen
+            title="ABHIRUCHI Restaurant Location">
+        </iframe>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Phone: 9703355700</p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/917093625215">
+                7093625215
+            </a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:chandakaramyasri29@gmail.com">
+                chandakaramyasri29@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/ramyasri_chandaka/"
+               target="_blank">
+                Follow Us
+            </a>
+        </p>
+
+        <form id="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Enquiry
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© <span id="year"></span> ABHIRUCHI Restaurant</p>
+
+    <p>Authentic South Indian Flavours</p>
+
+    <a href="#home">Back to Top ↑</a>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
