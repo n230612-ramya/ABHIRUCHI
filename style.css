@@ -72,7 +72,7 @@ header {
     border-radius: 5px;
 }
 
-/* HERO */
+/* HERO SECTION */
 
 .hero {
     display: flex;
@@ -136,6 +136,8 @@ section h2 {
     margin-bottom: 25px;
 }
 
+/* ABOUT */
+
 .about {
     background: #f5e7cf;
 }
@@ -150,7 +152,7 @@ section h2 {
     padding-left: 25px;
 }
 
-/* FOOD MENU */
+/* MENU */
 
 .food-container {
     display: grid;
@@ -188,7 +190,12 @@ section h2 {
     margin-top: 10px;
 }
 
-/* PRICING TABLE */
+.food-card button:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+/* PRICING */
 
 table {
     width: 100%;
@@ -316,7 +323,6 @@ footer a {
     .food-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
 @media (max-width: 480px) {
@@ -336,5 +342,9 @@ footer a {
     .cart-row {
         flex-wrap: wrap;
     }
-
 }
+
+
+
+
+
